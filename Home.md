@@ -14,9 +14,11 @@ _The current development state is __ALPHA__, many features remain to be implemen
 The goal of this project is to provide the tools to create your own controls, without depending on MAUI built-in native controls. When an out-of-the box control is limiting or slowing down your app you would have the freedom to create a custom drawn one, then include it inside a `Canvas` MAUI view.   
 You could also choose to create a totally drawn app with one native view - the canvas, for navigating over it a `SkiaShell` is provided.
 
-## Quick Start
+# How it works
 ...
-## How To
+
+# Quick Start
 ...
-## How it works
+
+# How To
 ...
