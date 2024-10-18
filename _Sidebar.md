@@ -1,10 +1,10 @@
 - [Home](Home)
-- Documentation
-  - [Introduction](Introduction)
-  - [Setup](Setup)
+- DrawnUI for .NET MAUI
+  - [Introduction](DrawnUI-for-.NET-MAUI)
+  - [Installation](Installation)
   - [Usage](Usage)
-- API Reference
-  - [Endpoints](Endpoints)
-  - [Authentication](Authentication)
-  - [Rate Limiting](Rate-Limiting)
-- [FAQ](FAQ)
+- Documentation
+  - [1. Some Docs](1.-Some-Docs)
+  - [2. Controls](2.-Controls)
+  - [3. Demos and Use‐cases](3.-Demos-and-Use‐cases)
+  - [4. To Do](4.-To-Do)
