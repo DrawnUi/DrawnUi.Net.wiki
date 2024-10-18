@@ -1,10 +1,6 @@
 - [Home](Home)
-- DrawnUI for .NET MAUI
-  - [Introduction](DrawnUI-for-.NET-MAUI)
-  - [Installation](Installation)
-  - [Usage](Usage)
 - Documentation
-  - [1. Some Docs](1.-Some-Docs)
+  - [1. Some Docs](1.-Some-Docs.md)
   - [2. Controls](2.-Controls)
   - [3. Demos and Use‐cases](3.-Demos-and-Use‐cases)
   - [4. To Do](4.-To-Do)
