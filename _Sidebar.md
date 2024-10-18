@@ -1,0 +1,10 @@
+- [Home](Home)
+- Documentation
+  - [Introduction](Introduction)
+  - [Setup](Setup)
+  - [Usage](Usage)
+- API Reference
+  - [Endpoints](Endpoints)
+  - [Authentication](Authentication)
+  - [Rate Limiting](Rate-Limiting)
+- [FAQ](FAQ)
