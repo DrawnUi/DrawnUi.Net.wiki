@@ -1,5 +1,3 @@
-# DrawnUI for .NET MAUI
-
 Rendering engine to draw your UI on a Skia canvas, with gestures and animations, designed to draw pixel-perfect custom controls instead of using native ones. 
 
 Supports **iOS**, **MacCatalyst**, **Android**, **Windows**.
@@ -9,4 +7,4 @@ Supports **iOS**, **MacCatalyst**, **Android**, **Windows**.
  * Drawn controls are totally virtual, these are commands for the engine on what and how to draw on a skia canvas. 
 * Free to use under the MIT license, a nuget package is available. 
 
-📕 [Documentation and tutorials are now here!](https://taublast.github.io/DrawnUi/) 👈
+👉 [Documentation and tutorials are right here!](https://taublast.github.io/DrawnUi/)
