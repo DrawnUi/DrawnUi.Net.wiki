@@ -9,5 +9,4 @@ Supports **iOS**, **MacCatalyst**, **Android**, **Windows**.
  * Drawn controls are totally virtual, these are commands for the engine on what and how to draw on a skia canvas. 
 * Free to use under the MIT license, a nuget package is available. 
 
-The full documentation for DrawnUi is available at [https://taublast.github.io/DrawnUi/](https://taublast.github.io/DrawnUi/).
-Please visit the link above for the latest guides, tutorials, and API references.
+📕 [Documentation and tutorials are now here!](https://taublast.github.io/DrawnUi/) 👈
